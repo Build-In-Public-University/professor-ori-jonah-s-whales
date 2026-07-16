@@ -1,0 +1,39 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "jonah's whales",
+  "slug": "jonah-s-whales",
+  "repo": "professor-ori-jonah-s-whales",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 36,
+  "active_days": 10,
+  "first_seen": "2026-02-20T17:01:28.187000+00:00",
+  "last_seen": "2026-03-13T14:49:22.346000+00:00",
+  "top_channels": [
+    {
+      "channel": "jonah-log",
+      "messages": 31
+    },
+    {
+      "channel": "✍️defenders-log",
+      "messages": 4
+    },
+    {
+      "channel": "general",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "sasenchal",
+      "count": 3
+    },
+    {
+      "handle": "Defender",
+      "count": 1
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/jonah-s-whales?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.532056+00:00"
+}
